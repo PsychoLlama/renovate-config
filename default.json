@@ -39,7 +39,8 @@
   // Prod deps might have trickier behaviors and deserve a human pressing "merge".
   "packageRules": [
     {
-      "matchDepTypes": ["devDependencies"],
+      // npm calls them `devDependencies`, Cargo calls them `dev-dependencies`.
+      "matchDepTypes": ["devDependencies", "dev-dependencies"],
       "automerge": true
     },
     {
